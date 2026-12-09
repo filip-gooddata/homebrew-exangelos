@@ -1,28 +1,28 @@
 class Exangelos < Formula
   desc "Daemon with which agents subscribe to events from external sources"
   homepage "https://github.com/filip-gooddata/exangelos"
-  version "0.1.64"
+  version "0.1.65"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.64/exangelos-0.1.64-darwin-arm64.tar.gz"
-      sha256 "36a06854ec280f8bbf7eff9f10533497d8379bb3cdd94d94a30335309987cf3d"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.65/exangelos-0.1.65-darwin-arm64.tar.gz"
+      sha256 "aa32990d4146e9a2fafac364740bda4b2035549687ab5e51139f2fa23f1ac366"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.64/exangelos-0.1.64-darwin-x64.tar.gz"
-      sha256 "96da9569fa521c02802bcb69b415853f69613d90b54fff19973d5aac68799e7f"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.65/exangelos-0.1.65-darwin-x64.tar.gz"
+      sha256 "3a3d905616d806dba196a929800313b2d1e9087e1cc4ff9d10940c1b4be0bf28"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.64/exangelos-0.1.64-linux-arm64.tar.gz"
-      sha256 "123e09aebf3b9072acd503c064dddb5b3b6c1c2e931b68b2d835cb9d1137e563"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.65/exangelos-0.1.65-linux-arm64.tar.gz"
+      sha256 "c05e854a77570e168b4d9b78a8a0cc616dade16586f0c94a2825b7ea41abb59a"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.64/exangelos-0.1.64-linux-x64.tar.gz"
-      sha256 "f3913f2ab41ab7c9c783526c36f7d8989f20dee29993949172a01e7bd29735a3"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.65/exangelos-0.1.65-linux-x64.tar.gz"
+      sha256 "8caecb7192f3ef9d7067f6e6a2735d1e7eeb302b7579cd47f4c5847415492d34"
     end
   end
 
@@ -37,8 +37,13 @@ class Exangelos < Formula
         exangelos skill install
       Rerun it after each upgrade to update the skill.
 
-      brew upgrade exangelos does not restart the running daemon. Restart it
-      after each upgrade so it runs the new version:
+      Upgrade the daemon and the tray app together, so both run the same
+      version:
+        brew upgrade exangelos exangelos-app
+      Without the tray app, run brew upgrade exangelos.
+
+      brew upgrade does not restart the running daemon. Restart it after each
+      upgrade so it runs the new version:
         brew services restart exangelos
     EOS
   end
