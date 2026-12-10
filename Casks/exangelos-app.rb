@@ -1,11 +1,11 @@
 cask "exangelos-app" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.65"
-  sha256 arm:   "7d53b0172c55c96038344f30385710605bd1300e31f6b20f4463776a348e62c1",
-         intel: "4af5a142e069e2eb862c5b07b58b12a5894c011ae726c76b02da8518f3d61ac1"
+  version "0.1.66"
+  sha256 arm:   "2c7f3e6561bc960009160edc4c356bec2d3284fb71117f32ca8d5d52df576da4",
+         intel: "fc64f5f1d1f8fd5f1c9290a7c177b18f7b5dfcfe3e48e96350753d6f71ccfb15"
 
-  url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.65/Exangelos_#{version}_#{arch}.dmg"
+  url "https://github.com/filip-gooddata/exangelos/releases/download/v0.1.66/Exangelos_#{version}_#{arch}.dmg"
   name "Exangelos"
   desc "Daemon with which agents subscribe to events from external sources"
   homepage "https://github.com/filip-gooddata/exangelos"
