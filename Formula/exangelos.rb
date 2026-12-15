@@ -1,28 +1,28 @@
 class Exangelos < Formula
   desc "Daemon with which agents subscribe to events from external sources"
   homepage "https://github.com/filip-gooddata/exangelos"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.1/exangelos-0.2.1-darwin-arm64.tar.gz"
-      sha256 "ade4ce0e4bf04326ca0cf325667767102171987c73e5c700d35e33beb732b838"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.2/exangelos-0.2.2-darwin-arm64.tar.gz"
+      sha256 "363fb9ed188e83c8b0e39e444ef67289522ddf3f0bc578f3e674032766d26b55"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.1/exangelos-0.2.1-darwin-x64.tar.gz"
-      sha256 "10d43e7b22c22a3dd4919621f82065235c88bd3fb8f1e52bc2e4c33382ceca98"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.2/exangelos-0.2.2-darwin-x64.tar.gz"
+      sha256 "8dbbf1e599d5f5d3f07fd03012d6c4dcfdc7e0b6ec63d3cc6140974370699efc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.1/exangelos-0.2.1-linux-arm64.tar.gz"
-      sha256 "d5a87696ec37bb780d9c882fb4adc1da388f2f4633de23d594f33bb63b774704"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.2/exangelos-0.2.2-linux-arm64.tar.gz"
+      sha256 "2f71716b9b6970ee6f004c9beff4eb703c20ecef11b469ec4d6e14161714ded8"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.1/exangelos-0.2.1-linux-x64.tar.gz"
-      sha256 "49299b6c599afde847f8634f5b50e21cafb85528f6b2724b0eecd5e2d91e54a6"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.2/exangelos-0.2.2-linux-x64.tar.gz"
+      sha256 "300c2fd66cd9712f2b2ea2c799d75a4b9c81e4d6d9811e3816311c489fd04aec"
     end
   end
 
