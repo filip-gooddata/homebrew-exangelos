@@ -1,28 +1,28 @@
 class Exangelos < Formula
   desc "Daemon with which agents subscribe to events from external sources"
   homepage "https://github.com/filip-gooddata/exangelos"
-  version "0.2.6"
+  version "0.2.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.6/exangelos-0.2.6-darwin-arm64.tar.gz"
-      sha256 "8b0ad584bc92986e47a4548a6d10dcf9c9a26181f72fa45dae62121ec52c0e83"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.7/exangelos-0.2.7-darwin-arm64.tar.gz"
+      sha256 "67f5036e7e85107c7308eab5a800307a9b28306c094275488e27d4b61aec4a39"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.6/exangelos-0.2.6-darwin-x64.tar.gz"
-      sha256 "ea4de85efb9dd5c9cc7b8d1361694126d0807b855cbbebb5f87085cf0824e3fb"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.7/exangelos-0.2.7-darwin-x64.tar.gz"
+      sha256 "58426772c49850b6d08ae0c71d50a956bb630592da2bdb0df1aca495d584dbbc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.6/exangelos-0.2.6-linux-arm64.tar.gz"
-      sha256 "2a865134047106b57a2e581e9146ee98257011e0ba68940bba7e9478e535694e"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.7/exangelos-0.2.7-linux-arm64.tar.gz"
+      sha256 "158c5879085938f40f6fce2ab4f07e1e33efcdef725d042860a5a17729c52ca7"
     end
     on_intel do
-      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.6/exangelos-0.2.6-linux-x64.tar.gz"
-      sha256 "44cf186ad570b750a70c49d631d1e1011457a57b18e36df751553d12f44cacdd"
+      url "https://github.com/filip-gooddata/exangelos/releases/download/v0.2.7/exangelos-0.2.7-linux-x64.tar.gz"
+      sha256 "96019274fc7ff1f78d5cda73a42cb752d2b0cf9da9fa5134144cda8e2a4f7d72"
     end
   end
 
@@ -52,6 +52,7 @@ class Exangelos < Formula
     name macos: "exangelos.daemon", linux: "exangelos.daemon"
     run [opt_bin/"exangelos", "daemon"]
     keep_alive true
+    process_type :interactive
     environment_variables PATH: std_service_path_env
   end
 
